@@ -1,17 +1,17 @@
-# Rede Sal (SAL) — public experimental network
+# Rede Sal (SAL) — public network
 
 **English first.** Portuguese documentation is secondary/optional.
 
-> **Experimental software. This network may fail completely. Do not use
+> **Unaudited software. This network may fail completely. Do not use
 > money you cannot afford to lose.**
 
-**Public experimental network: organic value only if market forms, no
-sale/promise.**
+**Public network launched 2026-12-26 20:00 America/Sao_Paulo.**
+
+**Public network: organic value only if market forms, no sale/promise.**
 
 ## Launch status
 
-The Rede Sal experimental launch time — **2026-12-26 20:00
-America/Sao_Paulo** — has been **reached**.
+**Public network launched 2026-12-26 20:00 America/Sao_Paulo.**
 
 ## Launch parameters
 
@@ -26,7 +26,7 @@ America/Sao_Paulo** — has been **reached**.
 - Seed command: `node cliente-final/bin/rede-sal-seed.mjs`
 - Publication: https://github.com/naokitanaka197226/rede-sal
 - Release archive SHA-256:
-  `18b5c52fe1eccad50d2ba3efeb0f5969c8a70166d86e1097d5b526ffd5e0e754`
+  `4b619748baa737abf8959540e3e6b174feade2e160607e1b65fff41ffe340b47`
 - Source/manifest SHA-256: `<PENDING FINAL PUBLICATION>`
 - Transport identity fingerprint: `<PENDING>`
 
@@ -61,26 +61,13 @@ Verify the release archive hash before running any software.
 
 Read this before participating:
 
-- **No independent security audit has been completed.**
+- **Unaudited: no independent security audit has been completed.**
 - **No closed tests with independent operators have been completed.**
-- **No established community exists yet.**
-- **No 30-day advance announcement was completed.**
-- Legal, tax and trademark validation has not been completed for this
-  same-day launch.
-- The encrypted transport and Argon2id parameters are candidates and may
-  contain critical bugs.
-- Early hash power will be tiny. A stronger miner, botnet, rented hash
-  power or coordinated group may reorganize the chain or censor
-  transactions.
-- Bugs may require a pause, fork, new genesis or complete restart. Coins
-  and transactions may be lost.
-- There is **no sale** and **no promise of value, profit, appreciation,
-  liquidity, listing, redemption, backing or guaranteed exchange**.
-- USD/EUR/CNY references, if shown by wallet software, are display or
-  invoicing references only. They do not mean custody, backing, redemption
-  or a guaranteed exchange rate.
-- Never send your seed phrase or private key to anyone. The author will
-  never ask for it.
+- **No independent interoperability or protocol-security tests have been
+  completed.**
+- **No public market, exchange or redemption facility exists.**
+- **No sale by the author; no promise of value, liquidity or appreciation.**
+- The network may fail, stop, fork or be attacked, and any coins may become
+  worthless.
 
-Participate only if you understand that this experimental network may fail
-completely and that any value you assign to SAL may go to zero.
+Participate only if you understand that this network may fail completely.
