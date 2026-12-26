@@ -1,30 +1,32 @@
-# Rede Sal — experimental launch announcement
+# Rede Sal (SAL) — experimental network
 
-Author: **Naoki Tanaka**
+**English first.** Portuguese documentation is secondary/optional.
 
-Rede Sal is an experimental UTXO proof-of-work network. The coin is **Sal
-(SAL)**. This is a minimum same-day experimental launch candidate, **not** a
-mature, audited or safe production network.
+> **Experimental software. This network may fail completely. Do not use
+> money you cannot afford to lose.**
 
-## Launch fields
+## Launch status
 
-- Start time: **2026-12-26 20:00 America/Sao_Paulo** (**2026-12-26T23:00:00Z**).
-- Genesis timestamp: **1798326000000 ms** (**1798326000 seconds**).
-- Genesis nonce: **4577**.
+The Rede Sal experimental launch time — **2026-12-26 20:00
+America/Sao_Paulo** — has been **reached**.
+
+## Launch parameters
+
+- Network name: **Rede Sal**
+- Ticker: **SAL**
+- Genesis timestamp: `2026-12-26T20:00:00-03:00`
 - Genesis hash:
   `512d87887a616ba4eba7542f2db14b4f3d3c97622232cec9518fdd7cdf02201f`
-- Genesis proof-of-work hash:
-  `0000dc4aa18c97463661e447ca8e1b1325e08b7584476039428dbeb1266c2ef8`
-- Author genesis address:
+- Author allocation address:
   `sal1pljnzvx2kl2spx6vvgg3fjn4gsfd2n937v2ms3xzjahjzs2q9gcyqawt25q`
-- Seed nodes (IP literals): `<PENDING>`
-- Host/port: `<PENDING>`
+- Seed node (IP literal): `189.12.127.124`
 - Publication: https://github.com/naokitanaka197226/rede-sal
-- Release archive SHA-256: `85425d54e4a6ae13801c10aeb0b71c7be8b927d67191e190ed71c89dc2697fb9`
+- Release archive SHA-256:
+  `85425d54e4a6ae13801c10aeb0b71c7be8b927d67191e190ed71c89dc2697fb9`
 - Source/manifest SHA-256: `<PENDING FINAL PUBLICATION>`
 - Transport identity fingerprint: `<PENDING>`
 
-Seed nodes are still being prepared. Do not mine before the start time. Verify the release archive hash before running any software.
+Verify the release archive hash before running any software.
 
 ## Monetary rules
 
@@ -68,8 +70,8 @@ Read this before participating:
   transactions.
 - Bugs may require a pause, fork, new genesis or complete restart. Coins
   and transactions may be lost.
-- There is **no sale**, no promise of profit, appreciation, liquidity,
-  listing, redemption, backing or guaranteed exchange.
+- There is **no sale** and **no promise of value, profit, appreciation,
+  liquidity, listing, redemption, backing or guaranteed exchange**.
 - USD/EUR/CNY references, if shown by wallet software, are display or
   invoicing references only. They do not mean custody, backing, redemption
   or a guaranteed exchange rate.
