@@ -1,4 +1,4 @@
-# Rede Sal — experimental launch announcement (DRAFT, DO NOT PUBLISH YET)
+# Rede Sal — experimental launch announcement
 
 Author: **Naoki Tanaka**
 
@@ -6,10 +6,9 @@ Rede Sal is an experimental UTXO proof-of-work network. The coin is **Sal
 (SAL)**. This is a minimum same-day experimental launch candidate, **not** a
 mature, audited or safe production network.
 
-## Candidate launch fields — proposed time not approved
+## Launch fields
 
-- Proposed start time: **2026-12-26 20:00 America/Sao_Paulo**
-  (**2026-12-26T23:00:00Z**). This time is **not approved yet**.
+- Start time: **2026-12-26 20:00 America/Sao_Paulo** (**2026-12-26T23:00:00Z**).
 - Genesis timestamp: **1798326000000 ms** (**1798326000 seconds**).
 - Genesis nonce: **4577**.
 - Genesis hash:
@@ -20,14 +19,12 @@ mature, audited or safe production network.
   `sal1pljnzvx2kl2spx6vvgg3fjn4gsfd2n937v2ms3xzjahjzs2q9gcyqawt25q`
 - Seed nodes (IP literals): `<PENDING>`
 - Host/port: `<PENDING>`
-- Publication destination: `<PENDING>`
-- Release archive SHA-256: `<PENDING FINAL PUBLICATION>`
+- Publication: https://github.com/naokitanaka197226/rede-sal
+- Release archive SHA-256: `85425d54e4a6ae13801c10aeb0b71c7be8b927d67191e190ed71c89dc2697fb9`
 - Source/manifest SHA-256: `<PENDING FINAL PUBLICATION>`
 - Transport identity fingerprint: `<PENDING>`
 
-Do not mine or connect to a network claiming to be Rede Sal until the
-proposed time is approved, seeds/host/publication destination are filled in
-the final announcement and the hashes match.
+Seed nodes are still being prepared. Do not mine before the start time. Verify the release archive hash before running any software.
 
 ## Monetary rules
 
