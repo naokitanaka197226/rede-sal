@@ -1,9 +1,12 @@
-# Rede Sal (SAL) — experimental network
+# Rede Sal (SAL) — public experimental network
 
 **English first.** Portuguese documentation is secondary/optional.
 
 > **Experimental software. This network may fail completely. Do not use
 > money you cannot afford to lose.**
+
+**Public experimental network: organic value only if market forms, no
+sale/promise.**
 
 ## Launch status
 
@@ -19,10 +22,11 @@ America/Sao_Paulo** — has been **reached**.
   `512d87887a616ba4eba7542f2db14b4f3d3c97622232cec9518fdd7cdf02201f`
 - Author allocation address:
   `sal1pljnzvx2kl2spx6vvgg3fjn4gsfd2n937v2ms3xzjahjzs2q9gcyqawt25q`
-- Seed node (IP literal): `189.12.127.124`
+- Seed node (IP literal): `189.12.127.124:19726`
+- Seed command: `node cliente-final/bin/rede-sal-seed.mjs`
 - Publication: https://github.com/naokitanaka197226/rede-sal
 - Release archive SHA-256:
-  `85425d54e4a6ae13801c10aeb0b71c7be8b927d67191e190ed71c89dc2697fb9`
+  `18b5c52fe1eccad50d2ba3efeb0f5969c8a70166d86e1097d5b526ffd5e0e754`
 - Source/manifest SHA-256: `<PENDING FINAL PUBLICATION>`
 - Transport identity fingerprint: `<PENDING>`
 
