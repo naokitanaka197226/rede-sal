@@ -13,6 +13,15 @@
 
 **Public network launched 2026-12-26 20:00 America/Sao_Paulo.**
 
+## Stability fix update
+
+This package includes a stability fix:
+
+- **Peer reconnect:** peers reconnect automatically after a disconnect.
+- **No duplicate connections:** duplicate peer connections are prevented.
+- **Node 24:** use Node.js 24.
+- **Own mining address:** mine only to your own mining address. Do not mine to the author address.
+
 ## Launch parameters
 
 - Network name: **Rede Sal**
@@ -23,51 +32,48 @@
 - Author allocation address:
   `sal1pljnzvx2kl2spx6vvgg3fjn4gsfd2n937v2ms3xzjahjzs2q9gcyqawt25q`
 - Seed node (IP literal): `189.12.127.124:19726`
-- Seed command: `node cliente-final/bin/rede-sal-seed.mjs`
-- Publication: https://github.com/naokitanaka197226/rede-sal
-- Release archive SHA-256:
-  `990928a78bc34763ed23904dd930f07825bc115f37883f43e5835a7cddb92155`
-- Source/manifest SHA-256: `<PENDING FINAL PUBLICATION>`
-- Transport identity fingerprint: `<PENDING>`
+- P2P port: `19726`
+- RPC: `127.0.0.1:19727`
 
-Verify the release archive hash before running any software. **Node.js 24 required.** Each miner sets their own address: `SAL_ROLE=peer SAL_MINING_ADDRESS=sal1p... SAL_DATA_DIR=.dados-rede-sal node bin/rede-sal-seed.mjs`
+## Package
 
-## Monetary rules
+Download `rede-sal-v1-candidate.zip` from this repository or from the
+release.
 
-- Hard cap: **21,000,000 SAL**.
-- Author allocation in genesis: **1,050,000 SAL = 5%**, immediately
-  spendable, with no lock. This is not a no-premine or equal-start launch.
-- Mining reward: **19 SAL per block** initially.
-- Halving: every **525,000 blocks**.
-- Total mined after genesis: **19,950,000 SAL**.
-- Target block time: **60 seconds**.
-- Mined coinbase maturity: **100 blocks**.
-- After emission ends, miners receive transaction fees only.
+SHA-256:
 
-## Technical candidate
+```text
+cc29dd2be182fef96f28b8225c6f2e9a432f590e8abb1802289f1fbedb27e26a
+```
 
-- UTXO model; no smart contracts on the main network.
-- Candidate proof of work: Argon2id, 16 MiB, t=1, p=1.
-- Accumulated work is uniquely defined as
-  `sum(floor(2^256 / (target_i + 1)))`, including genesis.
-- Wallet: 24 words, English first/default and Portuguese second/optional;
-  `sal1p...` addresses.
-- Coin type `2147483647` is **provisional and unregistered**.
-- P2P seeds are manual IP literals only; there are no DNS seeds.
-- The author will mine at launch with **exactly one ordinary computer**,
-  using the same public software and rules.
+Requires Node.js 24. The package contains source and documentation, not
+keys or local chain data.
 
-## Risks and missing safeguards
+## How to run
 
-Read this before participating:
+1. Download the zip.
+2. Install Node.js 24.
+3. Extract the zip.
+4. Read `docs/PUBLIC-NETWORK.md` and `docs/MINING-AND-PEERS.md` inside the
+   package.
+5. Run the public node with the seed peer from the documentation.
+6. Mine only to your own address. Do not mine to the author address.
 
-- **Unaudited: no independent security audit has been completed.**
-- **No closed tests with independent operators have been completed.**
-- **No independent interoperability or protocol-security tests have been
-  completed.**
-- **No public market, exchange or redemption facility exists.**
-- **No sale by the author; no promise of value, liquidity or appreciation.**
-- The network may fail, stop, fork or be attacked, and any coins may become
-  worthless.
+## Genesis and author allocation
 
-Participate only if you understand that this network may fail completely.
+Genesis output goes to the author allocation address above. No other
+premine or author allocation is included in the launch parameters.
+
+## Risks
+
+Unaudited software. This network may fail completely. Do not use money
+you cannot afford to lose.
+
+- No promise of value, liquidity, listing, profit, or continuity.
+- Public network: organic value only if market forms, no sale/promise.
+- The seed node may go offline.
+- Bugs, forks, and data loss are possible.
+
+## License
+
+See the license file inside the package.
