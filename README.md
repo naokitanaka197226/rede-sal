@@ -7,7 +7,7 @@
 
 **Public network launched 2026-12-26 20:00 America/Sao_Paulo.**
 
-**Public network: organic value only if market forms, no sale/promise.**
+**Public network: organic value only if market forms, no sale/promise.** **v1.2:** download `rede-sal-v1.2.zip` from the [v1.2 release](https://github.com/naokitanaka197226/rede-sal/releases/tag/v1.2) and see the `QUADRO_INVALIDO` (proxy) diagnostic at the end of this README — run outside Muse, on a normal PC, with Node 24 and your own address.
 
 ## Launch status
 
@@ -47,19 +47,19 @@ Version **v1.1** fixes external peer connections:
 
 ## Package
 
-Download `rede-sal-v1.1.zip` from the
-[v1.1 release](https://github.com/naokitanaka197226/rede-sal/releases/tag/v1.1).
+Download `rede-sal-v1.2.zip` from the
+[v1.2 release](https://github.com/naokitanaka197226/rede-sal/releases/tag/v1.2).
 
 SHA-256:
 
 ```text
-38dca8814ee94841ecaea0d3d9306fce4ee0c891617bab87c84dd26c6b3699e7
+d1e471f9d0821f0ea9026564c9e2487eecb6f9da8aade791ee82fe6b8fde2695
 ```
 
 Verify the download before running it:
 
 ```bash
-sha256sum rede-sal-v1.1.zip
+sha256sum rede-sal-v1.2.zip
 ```
 
 Requires Node.js 24. The package contains source and documentation, not
@@ -68,13 +68,13 @@ folder; the node entry point is `cliente-final/bin/rede-sal-seed.mjs`.
 
 ## How to run
 
-1. Download `rede-sal-v1.1.zip` from the v1.1 release and verify its
+1. Download `rede-sal-v1.2.zip` from the v1.2 release and verify its
    SHA-256 above.
 2. Install Node.js 24.
 3. Extract the zip and enter the extracted folder:
 
    ```bash
-   unzip rede-sal-v1.1.zip
+   unzip rede-sal-v1.2.zip
    cd rede-sal-v1-candidate
    node --version
    ```
@@ -91,7 +91,7 @@ folder; the node entry point is `cliente-final/bin/rede-sal-seed.mjs`.
 
 ## Updating an existing node
 
-Replace the program files with the v1.1 package and restart the node.
+Replace the program files with the v1.2 package and restart the node.
 **Preserve your existing data directory** (on the seed VPS this is
 `/var/lib/rede-sal`, with the program in
 `/opt/rede-sal/rede-sal-v1-candidate` running as the `rede-sal.service`
@@ -103,3 +103,16 @@ when updating.
 Genesis output goes to the author allocation address above. No other
 premine or sale is announced in this repository. The author allocation is
 not your mining address: mine only to your own address.
+
+## v1.2 — diagnostic: `QUADRO_INVALIDO` (proxy)
+
+If you see `QUADRO_INVALIDO`, a P2P frame arrived invalid/rejected. Likely cause: a **proxy** in the connection path (for example, the Muse environment) intercepting/altering P2P traffic; by itself, this does not indicate a defect in the package.
+
+Run it **outside Muse**, on a **normal PC**, with a direct connection (no proxy in the path), **Node 24**, and **your own mining address**:
+
+```bash
+node --version   # v24.x
+npm run minerar -- YOUR_ADDRESS
+```
+
+**Diagnóstico (pt-BR):** se aparecer `QUADRO_INVALIDO`, a causa provável é um **proxy** no caminho da conexão (por exemplo, o ambiente do Muse) interceptando/alterando o tráfego P2P. Rode **fora do Muse**, num **PC normal**, com conexão direta (sem proxy), **Node 24** e o **seu próprio endereço** (`npm run minerar -- SEU_ENDERECO`). Só considere o erro um problema do nó/pacote se ele persistir nessa conexão direta.
