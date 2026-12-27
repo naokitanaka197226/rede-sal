@@ -26,11 +26,11 @@
 - Seed command: `node cliente-final/bin/rede-sal-seed.mjs`
 - Publication: https://github.com/naokitanaka197226/rede-sal
 - Release archive SHA-256:
-  `4b619748baa737abf8959540e3e6b174feade2e160607e1b65fff41ffe340b47`
+  `990928a78bc34763ed23904dd930f07825bc115f37883f43e5835a7cddb92155`
 - Source/manifest SHA-256: `<PENDING FINAL PUBLICATION>`
 - Transport identity fingerprint: `<PENDING>`
 
-Verify the release archive hash before running any software.
+Verify the release archive hash before running any software. **Node.js 24 required.** Each miner sets their own address: `SAL_ROLE=peer SAL_MINING_ADDRESS=sal1p... SAL_DATA_DIR=.dados-rede-sal node bin/rede-sal-seed.mjs`
 
 ## Monetary rules
 
