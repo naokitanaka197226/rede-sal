@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="Rede Sal" width="320"></p>
+
 # Rede Sal (SAL) — public network
 
 **English first.** Portuguese documentation is secondary/optional.
